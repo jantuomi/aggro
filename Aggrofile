@@ -4,14 +4,6 @@
         "host": "0.0.0.0",
         "port": 8080
     },
-    "sendgrid_alerter": {
-        "api_url": "${AGGRO_SENDGRID_API_URL}",
-        "api_token": "${AGGRO_SENDGRID_API_TOKEN}",
-        "email_from": "${AGGRO_SENDGRID_FROM}",
-        "email_to": [
-            "${AGGRO_SENDGRID_TO}"
-        ]
-    },
     "plugins": {
         "aaniwalli_scraper": {
             "plugin": "ScraperSourcePlugin",
