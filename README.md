@@ -1,4 +1,5 @@
 # aggro
+
 A feed manipulator &amp; aggregator built with Python.
 
 Aggro is a tool for creating, manipulating and serving syndicated feeds based on data from arbitrary web pages with a post-like structure. Aggro is capable of sourcing content by scraping HTML, using JSON APIs, using existing RSS/Atom feeds and reading Facebook posts. These content streams can be manipulated (filtered, mapped over, concatenated, digested) to create new, transformed feeds.
@@ -16,6 +17,10 @@ Aggro is intended to be run as a long-lived process on a server. I personally ru
 ## Plugins
 
 Plugin documentation is a work in progress. For now, check out the implementation (see `plugins -> *Plugin.py -> Plugin.__init__`) to figure out what parameters to give to each plugin.
+
+## Release conventions
+
+Release tags use `YYYY.MM.DD.R`: start at `.0` each day and increment the single digit for new source releases.
 
 ## Author
 
